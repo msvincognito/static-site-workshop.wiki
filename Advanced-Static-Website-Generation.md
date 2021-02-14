@@ -1,9 +1,31 @@
 If you don't like to work with the theme we provide, but rather completely start from scratch, then we'll try to guide and help you as good as possible.
 
-The [Jekyll docs](https://jekyllrb.com/docs/) provide a solid basis to get started.
+The [Jekyll docs](https://jekyllrb.com/docs/) provide a solid basis to get started, and the majority of this guide will redirect to their website.
 
-## Requirements
-Jekyll has some per-requisites, so please check the J[Jekyll Requirements Page](https://jekyllrb.com/docs/installation/#requirements) and click on the Guide for your operating system (MacOS, Ubuntu, Windows or "Other Linux"), and go through those steps.
+You don't need to go over everything in this guide, however at some point you'll most likely have to use or understand it (you can then always look back to the documentation on how to do it).
+
+Recommendations for this advanced workshop:
+- Pre-requisites / Requirements
+- Install Jekyll
+- Site Structure
+    - Variables
+    - Partial-Templating
+    - Permalinks
+- Layouts
+- Content
+    - Pages
+    - Posts
+    - Data files (and/or collections)
+- Static Files (images)
+
+Additional Recommendations when wanting to create your own theme:
+- Theme
+   - Gem-based Theme (if you want to create and release your own theme to the web).
+- Assets
+
+
+## Pre-requisites / Requirements
+Jekyll has some pre-requisites, so please check the J[Jekyll Requirements Page](https://jekyllrb.com/docs/installation/#requirements) and click on the Guide for your operating system (MacOS, Ubuntu, Windows or "Other Linux"), and go through those steps.
 
 ## Install Jekyll
 During the "Requirements" phase, you should have finished by installing the jekyll bundler, and running `jekyll -v`, if this command gave you a version output, then you are ready to go and follow the [Quickstart Guide](https://jekyllrb.com/docs/).
