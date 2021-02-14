@@ -28,6 +28,36 @@ If you still want to keep the `minima` theme installed but overwrite its styling
 It is also possible to create your own gem-based theme, which is explained in [Creating a gem-based theme](https://jekyllrb.com/docs/themes/#creating-a-gem-based-theme), you can look at our [Jekyll Bootstrap Resume](https://github.com/nscharrenberg/jekyll-bootstrap-resume) to give  you an indication on how to structure it and how to test it.
 If you created a gem-based theme, then you might also want to publish it for everybody else to use as a theme. Follow [Publishing your theme](https://jekyllrb.com/docs/themes/#publishing-your-theme) to publish it on rubygem as a gem-based theme. 
 
+## Site Structure
+We recommend to check out [Directory Structure](https://jekyllrb.com/docs/structure/) to get an understanding of the structure in which Jekyll expects the structure. (You are however, free to structure it differently).
+
+### Liquid Templating Language
+Jekyll uses the Liquid Templating language, if you are interested into learning more about this you can checkout [Liquid](https://jekyllrb.com/docs/liquid/).
+
+### Variables
+Jekyll supports global, site and page variables. To get a better understanding on how to use them or create custom variables check out [Variables](https://jekyllrb.com/docs/variables/).
+
+### Partial Templating
+Jekyll supports Partial Templating, this means that you can split up your template and seperate them into multiple files. This makes you able to recycle code-portions while following DRY-type of principles.
+e.g decoupling your head (title, meta data, styling) such that you can re-use it in different layouts while only having to code it once.
+
+Information about partial templating can be find in [Includes](https://jekyllrb.com/docs/includes/).
+
+### Permalinks
+Permalinks are the output paths for your pages, posts or collections. They allow to structure your URL, and having easy and understandable URL structures can be very important (especially when dynamic).
+
+Check out [Permalinks](https://jekyllrb.com/docs/permalinks/) to learn more about this.
+
+### Pagination
+When working with blogs, collections or data files you might want to have some pagination, to avoid your website being immensely long, and limiting the amount of results you get to see per page.
+
+Checkout [Pagination](https://jekyllrb.com/docs/pagination/) on how to add this.
+
+## Layouts
+You probably want to have some uniform layouts, that pages or posts would adhere to (so that you only write the code once, and then use use and append your content in there when needed).
+
+Information can be found in [Layouts](https://jekyllrb.com/docs/layouts/).
+
 ## Content
 ### Pages
 The creation of pages can be found in [Pages](https://jekyllrb.com/docs/pages/), which works using either markdown (md) and html. 
@@ -71,3 +101,18 @@ Tip: Look at the workshop repository on how you could use data files. (We decide
 
 ### Assets & Static Files
 Information on Things like styling, images, fonts and javascript you can check [Assets](https://jekyllrb.com/docs/assets/) and [Static Files](https://jekyllrb.com/docs/static-files/).
+
+## Plugins
+Jekyll has a plugin system, so you are able to add plugins or make your own plugins.
+We won't go into this in great detail, but information on plugins can be found in [Plugins](https://jekyllrb.com/docs/plugins/).
+
+## Migrating from existing blogging site?
+If you already have a website, but think Jekyll could be easier and better, than you can easily migrate your posts from your website to Jekyll.
+
+Check the [Jekyll Importer](https://import.jekyllrb.com/docs/home/) page if your current platform is supported (A lot of major platforms such as Wordpress is already supported).
+
+## Deploy your website
+There are a couple of ways to deploy your website, manually, automatically (CI/CD) or using a third-party.
+Check out [Deployment](https://jekyllrb.com/docs/deployment/).
+
+
