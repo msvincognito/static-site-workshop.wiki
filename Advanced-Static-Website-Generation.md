@@ -1,3 +1,5 @@
+**Advanced workshop video recording:** [link](https://nx17402.your-storageshare.de/s/oQ68yR8mbN8orPC)
+
 If you don't like to work with the theme we provide, but rather completely start from scratch, then we'll try to guide and help you as good as possible.
 
 The [Jekyll docs](https://jekyllrb.com/docs/) provide a solid basis to get started, and the majority of this guide will redirect to their website.
